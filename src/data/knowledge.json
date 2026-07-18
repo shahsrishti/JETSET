@@ -1,0 +1,282 @@
+[
+  {
+    "id": "SOP-001",
+    "title": "Studio Opening Checklist",
+    "summary": "Complete step-by-step checklist for opening a new Jetset Pilates studio, including facility preparation, equipment setup, signage, and pre-opening walkthrough procedures.",
+    "category": "Studio Opening",
+    "tags": ["opening", "checklist", "facility", "setup"],
+    "content": "Before opening day, ensure the following: 1) Complete facility walkthrough with landlord and confirm certificate of occupancy. 2) Install all reformer equipment per Jetset specifications (minimum 12 reformers per studio). 3) Set up sound system and load approved playlist library. 4) Install Jetset branding, signage, and wayfinding. 5) Stock retail area with approved merchandise. 6) Complete POS system setup and test all payment terminals. 7) Post emergency exits and safety signage. 8) Verify HVAC and air filtration systems are operational. 9) Stock cleaning supplies per sanitation SOP. 10) Complete final photography for marketing assets.",
+    "responseTime": "< 1 second",
+    "confidence": 0.95
+  },
+  {
+    "id": "SOP-002",
+    "title": "Instructor Certification Requirements",
+    "summary": "Outlines the complete certification process for Jetset Pilates instructors, including prerequisites, training modules, assessment criteria, and renewal requirements.",
+    "category": "Instructor Training",
+    "tags": ["certification", "instructor", "training", "requirements"],
+    "content": "All Jetset instructors must complete: 1) 200-hour comprehensive Pilates teacher training (or equivalent with advanced standing). 2) Jetset-specific choreography and music integration module (40 hours). 3) Brand immersion workshop (8 hours). 4) CPR/AED certification (current). 5) Shadow teaching of 10 classes with certified Jetset instructor. 6) Final assessment: teach 3 classes evaluated by Operations team. Certification is valid for 2 years. Renewal requires 16 continuing education credits and a current choreography module update.",
+    "responseTime": "< 1 second",
+    "confidence": 0.97
+  },
+  {
+    "id": "SOP-003",
+    "title": "Equipment Ordering Process",
+    "summary": "Step-by-step guide for ordering studio equipment, including approved vendors, lead times, budget approvals, and delivery coordination procedures.",
+    "category": "Equipment",
+    "tags": ["equipment", "ordering", "vendors", "procurement"],
+    "content": "Equipment orders follow this process: 1) Submit Equipment Request Form to Operations. 2) Operations reviews and approves within 3 business days. 3) For orders under $5,000, franchise owner can proceed with approved vendors. 4) For orders over $5,000, VP approval required. 5) Approved vendors: Balanced Body (reformers), Merrithew (accessories), Custom Sound (audio). 6) Standard lead time: 6-8 weeks. 7) Coordinate delivery with studio manager. 8) Complete installation checklist upon delivery. 9) Submit photos of setup to Operations for approval.",
+    "responseTime": "< 1 second",
+    "confidence": 0.93
+  },
+  {
+    "id": "SOP-004",
+    "title": "Daily Studio Cleaning Standards",
+    "summary": "Comprehensive cleaning and sanitation protocols for maintaining Jetset Pilates studio hygiene standards, including equipment cleaning, mat sanitization, and facility maintenance.",
+    "category": "Operations",
+    "tags": ["cleaning", "sanitation", "standards", "daily"],
+    "content": "Daily cleaning requirements: 1) Wipe down all reformers with approved sanitizer before and after each class. 2) Launder all towels and headrest covers after each use. 3) Vacuum and mop all studio floors. 4) Clean and sanitize all common areas, restrooms, and retail space. 5) Restock cleaning supplies at each station. 6) Deep clean equipment weekly (including strap inspection). 7) Monthly deep clean of HVAC vents and filters. Use only Jetset-approved EPA-registered disinfectants. Document cleaning completion in daily log.",
+    "responseTime": "< 1 second",
+    "confidence": 0.96
+  },
+  {
+    "id": "SOP-005",
+    "title": "Music Licensing and Playlist Management",
+    "summary": "Guidelines for music licensing compliance, approved streaming services, playlist curation standards, and the process for requesting new music additions.",
+    "category": "Operations",
+    "tags": ["music", "licensing", "playlist", "compliance"],
+    "content": "Music compliance: 1) All studios must use Jetset-approved music platform (Spotify Business or equivalent licensed service). 2) Personal Spotify accounts are NOT permitted for studio use. 3) Playlists must follow Jetset choreography tempo guidelines (BPM ranges by class type). 4) New music requests go through the Music Committee review (monthly cycle). 5) Submit requests via the Music Request Form. 6) Explicit content requires approval from VP of Brand. 7) Maintain current ASCAP/BMI licensing documentation on-site.",
+    "responseTime": "< 1 second",
+    "confidence": 0.94
+  },
+  {
+    "id": "SOP-006",
+    "title": "Emergency Procedures Protocol",
+    "summary": "Emergency response procedures for Jetset Pilates studios, covering medical emergencies, fire evacuation, severe weather, and incident reporting requirements.",
+    "category": "Operations",
+    "tags": ["emergency", "safety", "evacuation", "protocol"],
+    "content": "Emergency procedures: 1) Medical emergency: Call 911 immediately, administer first aid/CPR if trained, do not move injured person, complete Incident Report within 24 hours. 2) Fire: Activate alarm, evacuate all members, meet at designated assembly point, call 911, do not re-enter. 3) Severe weather: Move to designated interior safe area, away from windows. 4) All staff must complete emergency response training quarterly. 5) Emergency contact numbers posted at front desk and in each studio room. 6) Incident reports submitted to Operations within 24 hours. 7) Follow-up call to franchisee within 48 hours.",
+    "responseTime": "< 1 second",
+    "confidence": 0.98
+  },
+  {
+    "id": "SOP-007",
+    "title": "Franchise Owner Onboarding Process",
+    "summary": "Complete onboarding roadmap for new Jetset Pilates franchise owners, including required documents, training schedule, system access setup, and launch milestones.",
+    "category": "Franchise Support",
+    "tags": ["onboarding", "franchise", "owner", "process"],
+    "content": "Franchise onboarding timeline: Week 1-2: Sign Franchise Agreement and complete financial documentation. Week 3-4: Attend Brand Immersion Training (3 days, Jetset HQ). Week 5-8: Facility buildout and equipment ordering. Week 6-8: Recruit and train studio manager. Week 8-10: Instructor recruitment and Jetset certification. Week 10-11: POS system setup and staff training. Week 11-12: Soft launch with friends and family. Week 12: Grand Opening. Required documents: Franchise Agreement, LLC documentation, insurance certificates, lease agreement, personal financial statement.",
+    "responseTime": "< 1 second",
+    "confidence": 0.92
+  },
+  {
+    "id": "SOP-008",
+    "title": "Instructor Hiring Guidelines",
+    "summary": "Recruitment and hiring guidelines for Pilates instructors, including interview criteria, skill assessment, cultural fit evaluation, and compensation benchmarks.",
+    "category": "Instructor Training",
+    "tags": ["hiring", "instructor", "recruitment", "interview"],
+    "content": "Instructor hiring process: 1) Post on approved job boards (Indeed, Pilates-specific boards). 2) Screen resumes for minimum 200-hour teacher training certification. 3) Phone screen with Studio Manager (15 min). 4) In-person audition teach (45 min class). 5) Interview with Studio Manager and one certified Jetset instructor. 6) Background check and reference verification. 7) Offer letter from franchise owner (compensation within Jetset guidelines). 8) Onboarding: 2-week orientation including Jetset choreography training. Salary range: $35-$55 per class depending on market and experience.",
+    "responseTime": "< 1 second",
+    "confidence": 0.91
+  },
+  {
+    "id": "SOP-009",
+    "title": "Marketing Launch Kit",
+    "summary": "Pre-launch marketing strategy and materials for new Jetset Pilates studios, including social media guidelines, local partnerships, and grand opening event planning.",
+    "category": "Marketing",
+    "tags": ["marketing", "launch", "grand-opening", "social-media"],
+    "content": "Marketing launch kit: 1) Social media accounts setup (Instagram, TikTok, Facebook) using Jetset brand guidelines. 2) Pre-launch content calendar (8 weeks before opening). 3) Local influencer partnership program (compplimentary memberships). 4) Grand opening event planning checklist. 5) Local business partnership outreach (hotels, spas, corporate wellness). 6) Google Business Profile setup and optimization. 7) Mailchimp email list setup for local leads. 8) Jetset HQ provides brand assets, photography, and approved copy. 9) Budget: $5,000-$10,000 recommended for grand opening campaign.",
+    "responseTime": "< 1 second",
+    "confidence": 0.90
+  },
+  {
+    "id": "SOP-010",
+    "title": "Member Onboarding Experience",
+    "summary": "Standardized member welcome process, from first visit through ongoing engagement, including trial class procedures, membership options, and follow-up protocols.",
+    "category": "Operations",
+    "tags": ["member", "onboarding", "welcome", "engagement"],
+    "content": "Member onboarding: 1) First-time visitors receive complimentary intro class. 2) Pre-class: Tour of studio, equipment explanation, health questionnaire. 3) Post-class: Welcome conversation with front desk, membership options presentation. 4) Within 24 hours: Welcome email with studio info, instructor bios, class schedule. 5) Day 3: Personal follow-up text from studio manager. 6) Day 7: Invitation to private Facebook community. 7) Day 14: Check-in email asking about experience. 8) Day 30: Survey and referral incentive offer. Membership tiers: 8 classes/month ($199), Unlimited ($299), Drop-in ($40).",
+    "responseTime": "< 1 second",
+    "confidence": 0.93
+  },
+  {
+    "id": "SOP-011",
+    "title": "Support Ticket Routing System",
+    "summary": "How to categorize, prioritize, and route operational support tickets to the appropriate Jetset Operations team members based on issue type and urgency.",
+    "category": "Franchise Support",
+    "tags": ["support", "ticket", "routing", "priority"],
+    "content": "Ticket routing: 1) Equipment issues → Equipment Specialist (24-hour response). 2) Billing/payments → Finance Team (48-hour response). 3) Instructor certification → Training Team (72-hour response). 4) Marketing requests → Marketing Team (48-hour response). 5) Legal/compliance → Legal Team (72-hour response). 6) Technical/POS → IT Support (4-hour response for critical, 24-hour for standard). 7) Brand questions → Brand Team (48-hour response). Priority levels: Critical (studio cannot operate), High (member-facing impact), Medium (operational inconvenience), Low (general question). All tickets logged in Zendesk.",
+    "responseTime": "< 1 second",
+    "confidence": 0.94
+  },
+  {
+    "id": "SOP-012",
+    "title": "Reformer Maintenance Schedule",
+    "summary": "Preventive maintenance schedule for Pilates reformers, including daily, weekly, monthly, and quarterly maintenance tasks to ensure equipment longevity and safety.",
+    "category": "Equipment",
+    "tags": ["reformer", "maintenance", "preventive", "schedule"],
+    "content": "Reformer maintenance: Daily: Wipe down all surfaces, check springs for visible wear. Weekly: Lubricate rails, check alignment, tighten hardware. Monthly: Full spring inspection, carriage wheel check, strap inspection. Quarterly: Professional maintenance service recommended. Annual: Complete overhaul by certified technician. Replacement schedule: Springs every 2 years (or sooner with heavy use), Carriage wheels every 3 years, Straps annually. Report any equipment issues immediately via Equipment Issue Form. Do NOT attempt repairs without authorization.",
+    "responseTime": "< 1 second",
+    "confidence": 0.95
+  },
+  {
+    "id": "SOP-013",
+    "title": "Class Scheduling Best Practices",
+    "summary": "Recommended class scheduling strategies for maximizing studio capacity, instructor utilization, and member satisfaction across different market demographics.",
+    "category": "Operations",
+    "tags": ["scheduling", "classes", "capacity", "optimization"],
+    "content": "Scheduling best practices: 1) Peak hours: 6am-8am, 9am-11am, 5pm-7pm (weekdays). 2) Weekend peak: 8am-11am. 3) Minimum 15-minute gap between classes for cleaning. 4) Average class capacity target: 80%+ utilization. 5) Offer variety: mix of Beginner, Intermediate, and Advanced classes. 6) Schedule at least 2 beginner classes per week for new member retention. 7) Use scheduling software (Mindbody or equivalent) integrated with POS. 8) Review utilization reports weekly and adjust schedule quarterly. 9) Instructor-to-class ratio: no more than 4 classes per instructor per week for quality.",
+    "responseTime": "< 1 second",
+    "confidence": 0.92
+  },
+  {
+    "id": "SOP-014",
+    "title": "Insurance and Liability Requirements",
+    "summary": "Insurance coverage requirements for Jetset Pilates studios, including general liability, professional liability, property insurance, and member waiver procedures.",
+    "category": "Franchise Support",
+    "tags": ["insurance", "liability", "coverage", "waiver"],
+    "content": "Insurance requirements: 1) General liability: $2M per occurrence, $5M aggregate. 2) Professional liability (instructors): $1M per occurrence. 3) Property insurance: Full replacement value. 4) Workers compensation: As required by state law. 5) Business interruption: 6 months coverage recommended. 6) All members must sign liability waiver before first class. 7) Waivers stored digitally for 7 years minimum. 8) Insurance certificates filed with Jetset HQ annually. 9) Notify Jetset of any claims within 24 hours. Approved providers available through Jetset Insurance Program.",
+    "responseTime": "< 1 second",
+    "confidence": 0.96
+  },
+  {
+    "id": "SOP-015",
+    "title": "Choreography Update Process",
+    "summary": "How new choreography is developed, tested, rolled out to studios, and the process for instructors to learn and integrate new routines into their classes.",
+    "category": "Instructor Training",
+    "tags": ["choreography", "updates", "training", "integration"],
+    "content": "Choreography updates: 1) Jetset HQ releases new choreography quarterly. 2) Updates distributed via instructor portal. 3) Each update includes video tutorial and written breakdown. 4) Instructors must complete training module within 30 days. 5) Studio Managers coordinate practice sessions. 6) New choreography goes live 60 days after distribution. 7) HQ provides optional live training webinars. 8) Franchise owners can request early access. 9) Feedback on new choreography submitted through Instructor Feedback Form. All choreography is proprietary and cannot be shared outside Jetset.",
+    "responseTime": "< 1 second",
+    "confidence": 0.93
+  },
+  {
+    "id": "SOP-016",
+    "title": "Revenue Reporting Requirements",
+    "summary": "Monthly and quarterly revenue reporting standards, required financial metrics, submission deadlines, and how to access reporting dashboards.",
+    "category": "Operations",
+    "tags": ["revenue", "reporting", "financial", "metrics"],
+    "content": "Revenue reporting: 1) Monthly revenue report due by 5th of following month. 2) Required metrics: Total revenue, class count, average attendance, membership count, new member sign-ups, churn rate. 3) Submit via Franchise Portal dashboard. 4) Quarterly business review with Operations team (scheduled automatically). 5) Annual financial audit required. 6) Access reporting dashboard at franchise.jetsetpilates.com/reports. 7) Use approved accounting software (QuickBooks or equivalent). 8) Revenue splits: 6% royalty fee to Jetset HQ, paid monthly. 9) Marketing fund contribution: 2% of gross revenue.",
+    "responseTime": "< 1 second",
+    "confidence": 0.94
+  },
+  {
+    "id": "SOP-017",
+    "title": "Studio Renovation Guidelines",
+    "summary": "Standards and approval process for studio renovations, rebrands, or expansions, including design requirements, vendor selection, and budget approval workflows.",
+    "category": "Studio Opening",
+    "tags": ["renovation", "expansion", "design", "approval"],
+    "content": "Renovation process: 1) Submit Renovation Request Form to Operations. 2) Initial review within 10 business days. 3) Approved renovations: cosmetic updates (paint, flooring, fixtures). 4) Major renovations (layout changes, expansion) require HQ architectural review. 5) All design must comply with Jetset Brand Standards Manual. 6) Use approved vendors list (minimum 3 bids required for $10K+). 7) Budget approval: <$25K franchisee, $25K-$100K VP approval, >$100K CEO approval. 8) Construction timeline and milestones submitted to Operations. 9) Final inspection by Jetset Operations before reopening.",
+    "responseTime": "< 1 second",
+    "confidence": 0.91
+  },
+  {
+    "id": "SOP-018",
+    "title": "Member Complaint Resolution",
+    "summary": "Standardized process for handling member complaints, escalation procedures, resolution timelines, and documentation requirements for franchise operations.",
+    "category": "Franchise Support",
+    "tags": ["complaints", "resolution", "escalation", "member"],
+    "content": "Complaint resolution: 1) Front desk staff handles initial complaint (resolve within 24 hours when possible). 2) Document complaint in Member Services Log. 3) If unresolved: escalate to Studio Manager (48-hour resolution). 4) If member is unsatisfied: escalate to Franchise Owner. 5) Serious complaints (injury, discrimination, safety): immediate escalation to Jetset Operations. 6) All complaints receive follow-up within 72 hours. 7) Resolution options: class credit, membership adjustment, personal apology from manager. 8) Chronic complaints (3+) trigger formal investigation. 9) Monthly complaint summary submitted to Operations.",
+    "responseTime": "< 1 second",
+    "confidence": 0.95
+  },
+  {
+    "id": "SOP-019",
+    "title": "Technology Systems Setup",
+    "summary": "Guide for setting up and integrating required technology systems including POS, scheduling, CRM, communication tools, and security systems.",
+    "category": "Studio Opening",
+    "tags": ["technology", "POS", "CRM", "systems"],
+    "content": "Technology setup: 1) POS System: Mindbody or equivalent (Jetset-approved). 2) Scheduling: Integrated with POS platform. 3) CRM: HubSpot or Jetset CRM module. 4) Communication: Slack workspace for staff, email via Google Workspace. 5) Security: Camera system (minimum 8 cameras), key fob access. 6) WiFi: Business-grade internet (minimum 100 Mbps). 7) Sound system: Bluetooth-enabled, Jetset-approved speakers. 8) Digital signage: 55-inch display for class schedule. 9) All systems must integrate with Jetset HQ reporting. IT support available 9am-6pm EST.",
+    "responseTime": "< 1 second",
+    "confidence": 0.92
+  },
+  {
+    "id": "SOP-020",
+    "title": "Instructor Performance Reviews",
+    "summary": "Framework for conducting instructor performance evaluations, including observation criteria, feedback processes, improvement plans, and recognition programs.",
+    "category": "Instructor Training",
+    "tags": ["performance", "review", "evaluation", "feedback"],
+    "content": "Performance reviews: 1) Quarterly observation of each instructor's class. 2) Evaluation criteria: technique accuracy, cue clarity, music integration, energy/engagement, member safety. 3) 360-degree feedback from members and peers. 4) Review meeting with Studio Manager (30 minutes). 5) Performance scorecard: 1-5 scale across all criteria. 6) Score below 3 triggers Improvement Plan (60-day timeline). 7) Top performers eligible for Lead Instructor designation. 8) Annual review determines compensation adjustments. 9) Recognition: Instructor of the Quarter, performance bonuses.",
+    "responseTime": "< 1 second",
+    "confidence": 0.93
+  },
+  {
+    "id": "SOP-021",
+    "title": "Social Media Content Guidelines",
+    "summary": "Approved social media practices, content creation standards, hashtag usage, photo/video guidelines, and community management protocols for Jetset studios.",
+    "category": "Marketing",
+    "tags": ["social-media", "content", "brand", "guidelines"],
+    "content": "Social media guidelines: 1) Post minimum 4x per week on Instagram. 2) Use approved hashtags: #JetsetPilates #JetsetLife #[City]Jetset. 3) No competitor mentions or comparisons. 4) Member photos require written consent. 5) Studio photography must meet Jetset brand standards (lighting, angles). 6) Respond to all comments within 24 hours. 7) No political, religious, or controversial content. 8) Tag @jetsetpilates on all posts. 9) Use approved caption templates from Marketing Hub. 10) Monthly content calendar submitted to Marketing for review.",
+    "responseTime": "< 1 second",
+    "confidence": 0.91
+  },
+  {
+    "id": "SOP-022",
+    "title": "Studio Manager Training Program",
+    "summary": "Comprehensive training curriculum for new studio managers covering operations, member experience, team leadership, and business management responsibilities.",
+    "category": "Franchise Support",
+    "tags": ["manager", "training", "leadership", "operations"],
+    "content": "Manager training: 1) Week 1: Jetset brand immersion and culture training. 2) Week 2: Operations systems (POS, scheduling, reporting). 3) Week 3: Member experience standards and service recovery. 4) Week 4: Team leadership and instructor management. 5) Week 5: Financial management and P&L basics. 6) Week 6: Marketing execution and local partnerships. 7) Ongoing: Monthly manager calls with Operations team. 8) Quarterly: Manager continuing education workshops. 9) Certification: Jetset Studio Manager Certification (required within 90 days of hire). Resources available in Jetset Learning Portal.",
+    "responseTime": "< 1 second",
+    "confidence": 0.94
+  },
+  {
+    "id": "SOP-023",
+    "title": "Quality Assurance Standards",
+    "summary": "Studio quality standards and mystery shopper program guidelines, including scoring criteria, improvement requirements, and recognition for top-performing studios.",
+    "category": "Operations",
+    "tags": ["quality", "standards", "mystery-shopper", "QA"],
+    "content": "Quality assurance: 1) Mystery shopper visits quarterly (unannounced). 2) Scoring criteria: cleanliness (25%), instructor quality (25%), member experience (25%), operations (25%). 3) Minimum score: 80/100 to maintain certification. 4) Score 90+: Excellence recognition and marketing incentive. 5) Score below 80: Improvement plan required within 30 days. 6) Score below 70: Operations intervention. 7) Studio self-audit monthly using QA checklist. 8) Annual quality certification renewal. 9) Feedback shared with franchise owner and studio manager within 2 weeks of visit.",
+    "responseTime": "< 1 second",
+    "confidence": 0.95
+  },
+  {
+    "id": "SOP-024",
+    "title": "Partnership and Corporate Wellness",
+    "summary": "Guide for establishing corporate wellness partnerships, local business collaborations, and special pricing structures for group bookings and corporate accounts.",
+    "category": "Marketing",
+    "tags": ["partnerships", "corporate", "wellness", "group"],
+    "content": "Partnership program: 1) Corporate wellness: Offer discounted rates for companies (10-20% off group packages). 2) Local business partnerships: cross-promotions with complementary businesses (spas, juice bars, athleisure). 3) Hotel concierge partnerships for tourist packages. 4) Minimum group size: 5 people. 5) Corporate packages: 10-class pack ($350), 20-class pack ($600), monthly unlimited ($250/person). 6) Partnership agreements reviewed by Legal. 7) Revenue tracking separate from regular membership. 8) Quarterly partnership performance review. 9) Marketing materials provided by Jetset HQ.",
+    "responseTime": "< 1 second",
+    "confidence": 0.90
+  },
+  {
+    "id": "SOP-025",
+    "title": "Health and Safety Compliance",
+    "summary": "Health department requirements, safety inspections, OSHA compliance, and ongoing safety monitoring procedures for Jetset Pilates studios.",
+    "category": "Operations",
+    "tags": ["health", "safety", "compliance", "OSHA"],
+    "content": "Health and safety: 1) Annual health department inspection (schedule proactively). 2) OSHA compliance: Maintain required safety documentation. 3) First aid kit: Fully stocked, inspected monthly. 4) AED device: Checked monthly, batteries replaced per manufacturer schedule. 5) Fire extinguishers: Inspected annually. 6) Emergency exits: Clear and marked, tested monthly. 7) Injury prevention: Proper warm-up and cool-down protocols. 8) Air quality: HVAC filters changed quarterly. 9) Slip prevention: Non-slip surfaces in wet areas. 10) Documentation: Safety inspection logs maintained for 3 years.",
+    "responseTime": "< 1 second",
+    "confidence": 0.97
+  },
+  {
+    "id": "SOP-026",
+    "title": "Vendor Management Process",
+    "summary": "Procedures for selecting, onboarding, and managing approved vendors for studio supplies, services, and operational needs.",
+    "category": "Equipment",
+    "tags": ["vendors", "procurement", "management", "supplies"],
+    "content": "Vendor management: 1) All vendors must be approved through Jetset Vendor Program. 2) Submit Vendor Request Form for new vendors. 3) Vendor evaluation: pricing, quality, reliability, compliance. 4) Approved vendor list updated quarterly. 5) Minimum 2 approved vendors per category. 6) Contracts over $10K require Legal review. 7) Payment terms: Net 30 standard. 8) Performance reviews: quarterly for critical vendors. 9) Vendor issues reported to Operations immediately. 10) Current approved vendors list available at franchise.jetsetpilates.com/vendors.",
+    "responseTime": "< 1 second",
+    "confidence": 0.92
+  },
+  {
+    "id": "SOP-027",
+    "title": "Class Format Standards",
+    "summary": "Standardized class format requirements including warm-up duration, class structure, cool-down protocols, and time management guidelines for all Jetset class types.",
+    "category": "Instructor Training",
+    "tags": ["class-format", "structure", "standards", "timing"],
+    "content": "Class format: 1) All classes: 50 minutes of instruction + 10 minutes transition. 2) Warm-up: 5-7 minutes (activating core, warming muscles). 3) Main sequence: 30-35 minutes (choreographed reformer work). 4) Cool-down: 5-7 minutes (stretching, relaxation). 5) Class types: Jetset Foundations (beginner), Jetset Sculpt (intermediate), Jetset Power (advanced). 6) Maximum 14 reformers per class. 7) Instructor must demonstrate modifications for all levels. 8) Music tempo changes aligned with choreography transitions. 9) No class changes without 48-hour notice to members.",
+    "responseTime": "< 1 second",
+    "confidence": 0.94
+  },
+  {
+    "id": "SOP-028",
+    "title": "Expansion Planning Process",
+    "summary": "Framework for evaluating and executing franchise expansion, including market analysis, site selection criteria, financial projections, and timeline requirements.",
+    "category": "Franchise Support",
+    "tags": ["expansion", "planning", "site-selection", "growth"],
+    "content": "Expansion process: 1) Market analysis: population density, income demographics, fitness market competition. 2) Site criteria: minimum 1,800 sq ft, parking, visibility, proximity to target demographic. 3) Financial requirements: $150K-$250K initial investment (excluding real estate). 4) Pro forma: 18-month P&L projection required. 5) Site approval: Jetset Real Estate team review. 6) Lease negotiation: Jetset Legal provides guidance. 7) Buildout timeline: 12-16 weeks from lease signing. 8) Opening timeline: 20-24 weeks from approval. 9) Multi-unit development agreements available for qualified operators.",
+    "responseTime": "< 1 second",
+    "confidence": 0.91
+  }
+]
